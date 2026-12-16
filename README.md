@@ -1,2 +1,1 @@
 # MusouGame
-oお試し
